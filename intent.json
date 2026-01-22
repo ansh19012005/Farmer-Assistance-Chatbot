@@ -1,0 +1,34 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Namaste"],
+      "responses": ["Hello Farmer! How can I help you today?", "Namaste! What farming help do you need?"]
+    },
+    {
+      "tag": "crop_suggestion",
+      "patterns": ["Which crop should I grow?", "Suggest crops", "Best crop for my land"],
+      "responses": ["You can grow wheat, rice, or maize based on your soil and climate.", "Consider soil type and rainfall before choosing crops."]
+    },
+    {
+      "tag": "fertilizer",
+      "patterns": ["Which fertilizer is best?", "Fertilizer for crops", "How to improve soil fertility"],
+      "responses": ["Use organic compost or NPK fertilizer based on soil testing.", "Vermicompost is good for improving soil health."]
+    },
+    {
+      "tag": "pest_control",
+      "patterns": ["How to control pests?", "Insects damaging crops", "Pesticide suggestion"],
+      "responses": ["Use neem oil spray for natural pest control.", "Consult your local agriculture office for safe pesticide usage."]
+    },
+    {
+      "tag": "irrigation",
+      "patterns": ["How much water is needed?", "Irrigation tips", "Best watering method"],
+      "responses": ["Drip irrigation helps save water.", "Water crops early morning or evening to reduce evaporation."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Thank you", "Goodbye"],
+      "responses": ["Good luck with your farming!", "Happy farming! See you soon."]
+    }
+  ]
+}
